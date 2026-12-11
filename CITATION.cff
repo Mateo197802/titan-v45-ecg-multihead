@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software package, cite the software and the source ECG datasets."
+message: "Please cite the published article below, the software version used, and the source ECG datasets."
 title: "TITAN V4.5 ECG Multihead"
 type: software
 version: 0.1.0
@@ -8,6 +8,40 @@ authors:
   - family-names: Gavilanes
     given-names: Mateo
 repository-code: "https://github.com/Mateo197802/titan-v45-ecg-multihead"
+preferred-citation:
+  type: article
+  title: "Modular CNN\u2013Transformer Specialist Cascades for Multi-Source 12-Lead ECG Rhythm and Pathology Classification"
+  authors:
+    - family-names: Gavilanes-Chavez
+      given-names: Isaac M.
+      orcid: "https://orcid.org/0009-0004-0737-2488"
+    - family-names: Guevara Lopez
+      given-names: Ethan Aaron
+      orcid: "https://orcid.org/0009-0009-0964-6266"
+    - family-names: Rodriguez Moran
+      given-names: Yehudhah Kennedy
+      orcid: "https://orcid.org/0009-0009-6098-7170"
+    - family-names: "Tirado-Esp\u00edn"
+      given-names: "Andr\u00e9s"
+      orcid: "https://orcid.org/0000-0002-5368-4122"
+    - family-names: Villalba-Meneses
+      given-names: Fernando
+      orcid: "https://orcid.org/0000-0002-7236-7499"
+    - family-names: "Vizca\u00edno-Imaca\u00f1a"
+      given-names: Paulina
+      orcid: "https://orcid.org/0000-0001-9575-3539"
+    - family-names: Almeida-Galarraga
+      given-names: Diego
+      orcid: "https://orcid.org/0000-0002-9196-335X"
+  journal: Life
+  year: 2026
+  month: 11
+  date-published: 2026-11-26
+  volume: "16"
+  issue: "12"
+  start: "2009"
+  doi: "10.3390/life16122009"
+  url: "https://www.mdpi.com/2075-1729/16/12/2009"
 license: Apache-2.0
 keywords:
   - electrocardiography

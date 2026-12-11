@@ -1,0 +1,83 @@
+{
+  "schema": "TITAN_PUBLICATION_EVIDENCE_V1",
+  "doi": "10.3390/life16122009",
+  "verified_on": "2026-12-10",
+  "publisher_url": "https://www.mdpi.com/2075-1729/16/12/2009",
+  "metadata_url": "https://api.crossref.org/works/10.3390/life16122009",
+  "integration_snapshot": "72f179c5db5dc8d956e43b8586f37f463d55b3fe",
+  "single_article_wide_code_commit_certified": false,
+  "artifacts": [
+    {
+      "id": "RELEASE_MANIFEST",
+      "commit": "8487b51666c1b8d930ec58c4ce4e26e5667df32f",
+      "path": "release-manifest.json",
+      "sha256": "44ff950d0c64d78b3a8af11f8bc7e558707088d1e9dea127ecf9558012facedf",
+      "bytes": 4215,
+      "scope": "ARTICLE_RELEASE"
+    },
+    {
+      "id": "GLOBAL_HEAD_CONTRACTS",
+      "commit": "3f072de59413f0bc341726f0266400895eaa0ea4",
+      "path": "outputs/models/heads/global_head_contracts.json",
+      "sha256": "ac73de5baf2e1b5416b37611c173f7d4979627639477fae2c68197e50c37d5fc",
+      "bytes": 1605,
+      "scope": "EXPLICIT_ARTICLE_REFERENCE_23"
+    },
+    {
+      "id": "HEAD_SUPPORT",
+      "commit": "3f072de59413f0bc341726f0266400895eaa0ea4",
+      "path": "docs/reviewer_experiments/RELEASE_HEAD_SUPPORT.md",
+      "sha256": "7053dcb7529d05444a02027b36a4571ed1d3abfb3d248ed55be5cf6e26eb4b95",
+      "bytes": 3579,
+      "scope": "EXPLICIT_ARTICLE_REFERENCE_24"
+    },
+    {
+      "id": "OTHER_CLASS",
+      "commit": "3f072de59413f0bc341726f0266400895eaa0ea4",
+      "path": "docs/reviewer_closure_experiments/OTHER_CLASS_VALIDATION.md",
+      "sha256": "bc93ee67ceaf5b447d4811a50e831fef53d5bee44a5157b99db5db6361ecc5f5",
+      "bytes": 12496,
+      "scope": "EXPLICIT_ARTICLE_REFERENCE_25"
+    },
+    {
+      "id": "CODE_RESULTS",
+      "commit": "63c74b3fde2c51f7f8cde4ad396d77a1bd16cb29",
+      "path": "docs/domain_adaptation/evidence/EXTERNAL_PER_CLASS_RESULTS.csv",
+      "sha256": "0a9f7ea81ac7f68c218733c86db69d53e09432ca02255a009727828e14b90cee",
+      "bytes": 13436,
+      "scope": "REPOSITORY_EVIDENCE_LINEAGE"
+    },
+    {
+      "id": "CODE_EVALUATION_RECEIPT",
+      "commit": "63c74b3fde2c51f7f8cde4ad396d77a1bd16cb29",
+      "path": "docs/domain_adaptation/evidence/WITHIN_CODE_EVALUATION_RECEIPT.json",
+      "sha256": "cb09a7e987bbf2bc5513f40323e48f813dfd7af8eec87ec12ae40d4aa601a60f",
+      "bytes": 2044,
+      "scope": "REPOSITORY_EVIDENCE_LINEAGE"
+    },
+    {
+      "id": "CODE_READBACK",
+      "commit": "63c74b3fde2c51f7f8cde4ad396d77a1bd16cb29",
+      "path": "docs/domain_adaptation/evidence/WITHIN_CODE_INDEPENDENT_READBACK.json",
+      "sha256": "e0edbee6ab477ce59383434e2c6687a7107110fcb787261c23588adb1b57bd02",
+      "bytes": 541,
+      "scope": "REPOSITORY_EVIDENCE_LINEAGE"
+    },
+    {
+      "id": "CODE_PROMOTION",
+      "commit": "63c74b3fde2c51f7f8cde4ad396d77a1bd16cb29",
+      "path": "docs/domain_adaptation/evidence/WITHIN_CODE_PROMOTION_DECISION.json",
+      "sha256": "b187f9fcb18dd7b0f916e2862b9ecbceaaeb00f3e352a43e787e98721c706e34",
+      "bytes": 2076,
+      "scope": "REPOSITORY_EVIDENCE_LINEAGE"
+    },
+    {
+      "id": "CODE_PACKAGE",
+      "commit": "72f179c5db5dc8d956e43b8586f37f463d55b3fe",
+      "path": "docs/external_evidence/TITAN_V45_EXTERNAL_EVIDENCE_PACKAGE.zip",
+      "sha256": "ae5c3457d49f07cca4978d37a3ef711bb326e3dd4cadb4a2f718d0f162470520",
+      "bytes": 1400441,
+      "scope": "CONSOLIDATED_EVIDENCE"
+    }
+  ]
+}
