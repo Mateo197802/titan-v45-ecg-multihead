@@ -7,6 +7,19 @@ This repository provides the implementation, evaluation evidence, and
 reproducibility tools. The reported results do not establish independent
 institutional or prospective clinical validation.
 
+## Published Article
+
+**Modular CNN-Transformer Specialist Cascades for Multi-Source 12-Lead ECG
+Rhythm and Pathology Classification.** *Life* **2026**, 16(12), article 2009.
+Published 26 November 2026.
+[Read the article](https://doi.org/10.3390/life16122009).
+
+Use [CITATION.cff](CITATION.cff) for the complete published author list and
+machine-readable citation. The [publication evidence map](docs/publication.md)
+identifies the original release, the commit explicitly cited by the article,
+and the frozen CODE evidence. It distinguishes those sources from the
+evolving repository and does not certify complete historical training replay.
+
 ## System Architecture
 
 The original profiles process ten-second, 12-lead windows at 125 Hz.
